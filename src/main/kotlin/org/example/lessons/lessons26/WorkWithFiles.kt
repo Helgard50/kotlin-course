@@ -48,16 +48,16 @@ fun main() {
     } else {
         println("Не удалось удалить директорию")
     }
-
-    println(file.parent) // Вывод: объект File для /path/to
-
-    val sourceFile = File("/path/to/source.txt")
-    val destinationFile = File("/path/to/destination.txt")
-    sourceFile.copyTo(destinationFile, overwrite = true) // Копирует файл, перезаписывая его при необходимости
-
-    val baseDir = File("/path/to")
-    val file1 = File("/path/to/nested/file.txt")
-    println(file.toRelativeString(baseDir)) // Вывод: nested/file.txt
+//
+//    println(file.parent) // Вывод: объект File для /path/to
+//
+//    val sourceFile = File("/path/to/source.txt")
+//    val destinationFile = File("/path/to/destination.txt")
+//    sourceFile.copyTo(destinationFile, overwrite = true) // Копирует файл, перезаписывая его при необходимости
+//
+//    val baseDir = File("/path/to")
+//    val file1 = File("/path/to/nested/file.txt")
+//    println(file.toRelativeString(baseDir)) // Вывод: nested/file.txt
 }
 
 fun searchFilesUsingWalk(startDir: String, query: String): List<String> {

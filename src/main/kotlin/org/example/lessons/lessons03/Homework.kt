@@ -1,4 +1,4 @@
-package org.example.lessons.lesson03.homework
+package org.example.lessons.lessons03
 
 // 1. Название мероприятия
 val eventName: String = "Hackathon Survival"

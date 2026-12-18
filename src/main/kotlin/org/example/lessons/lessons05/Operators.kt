@@ -1,4 +1,4 @@
-package org.example.lessons.lesson05
+package org.example.lessons.lessons05
 
 val sum = 10 + 5 // 15
 val diff = 10 - 5 // 5
